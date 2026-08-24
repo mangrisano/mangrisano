@@ -73,11 +73,20 @@ I build and ship my own tooling — small, focused, production-grade.
 
 <img src="https://raw.githubusercontent.com/mangrisano/jpick/main/docs/demo.gif" alt="jpick demo" width="640">
 
+**[gaze](https://github.com/mangrisano/gaze)** — small file-watcher CLI written in Go: re-runs a command whenever watched files change (like `entr`/`watchexec`). Recursive watching, debounced events, cancels the previous run on change, extension/ignore filtering and graceful Ctrl-C shutdown. Ships as prebuilt binaries and a Homebrew cask via GoReleaser.
+
+`brew install mangrisano/gaze/gaze`
+
+[![Release](https://img.shields.io/github/v/release/mangrisano/gaze?style=flat-square&logo=github&logoColor=white&color=3775A9)](https://github.com/mangrisano/gaze/releases)
+[![Go](https://img.shields.io/github/go-mod/go-version/mangrisano/gaze?style=flat-square&logo=go&logoColor=white&color=00ADD8)](https://github.com/mangrisano/gaze/blob/main/go.mod)
+[![Downloads](https://img.shields.io/github/downloads/mangrisano/gaze/total?style=flat-square&logo=github&logoColor=white&label=downloads&color=181717)](https://github.com/mangrisano/gaze/releases)
+[![Stars](https://img.shields.io/github/stars/mangrisano/gaze?style=flat-square&logo=github&logoColor=white&color=181717)](https://github.com/mangrisano/gaze)
+
 ---
 
 ### 🛠️ Tech I reach for
 
-- **Languages:** Python · C++ · TypeScript · Node.js
+- **Languages:** Python · C++ · Go · TypeScript · Node.js
 - **Backend:** FastAPI · Django · [django-ninja-aio-crud](https://github.com/caspel26/django-ninja-aio-crud) · SOAP · REST · microservices
 - **Infra & data:** Docker · Linux · PostgreSQL · Redis
 - **Domain:** PKI · X.509 · ASN.1 · TLS/SSL · client-cert auth · PKCS#12 · JOSE/JWT · FIDO2 · WebAuthn · remote signing · CA
