@@ -32,55 +32,15 @@ Beyond the product, I build **enterprise backends in Python / FastAPI** — incl
 
 I build and ship my own tooling — small, focused, production-grade.
 
-**[certinspect](https://github.com/mangrisano/certinspect)** — single-purpose X.509/TLS certificate inspector. Checks expiry, chain of trust, OCSP/CRL revocation, weak crypto and hostname match. Speaks plain text, JSON, CSV, Nagios and Prometheus; batch mode with concurrency and CI-friendly exit codes.
+**[certinspect](https://github.com/mangrisano/certinspect)** — X.509/TLS certificate inspector: expiry, chain of trust, OCSP/CRL revocation, weak crypto and hostname match, with text/JSON/CSV/Nagios/Prometheus output.
 
-`pip install certinspect`
+**[certminder](https://github.com/mangrisano/certminder)** — continuous TLS certificate monitor & alerter built on certinspect: scheduled checks, dedup and notifications (console / email / Slack / webhook).
 
-[![PyPI](https://img.shields.io/pypi/v/certinspect?style=flat-square&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/certinspect/)
-[![Python](https://img.shields.io/pypi/pyversions/certinspect?style=flat-square&logo=python&logoColor=white&color=3776AB)](https://pypi.org/project/certinspect/)
-[![Downloads](https://static.pepy.tech/badge/certinspect)](https://pepy.tech/project/certinspect)
-[![Stars](https://img.shields.io/github/stars/mangrisano/certinspect?style=flat-square&logo=github&logoColor=white&color=181717)](https://github.com/mangrisano/certinspect)
+**[cvewatcher](https://github.com/mangrisano/cvewatcher)** — self-hosted FastAPI service that matches your software inventory against the NIST NVD, with background monitoring and a web dashboard.
 
-<img src="https://raw.githubusercontent.com/mangrisano/certinspect/main/docs/demo.gif" alt="certinspect demo" width="640">
+**[jpick](https://github.com/mangrisano/jpick)** — tiny `jq`-like JSON query tool written in C++20.
 
-**[certminder](https://github.com/mangrisano/certminder)** — continuous TLS certificate monitor & alerter built on top of certinspect: scheduled checks, state memory, dedup and notifications (console / email / Slack / webhook). Currently monitoring **78 public-healthcare TLS endpoints** in production.
-
-`pip install certminder`
-
-[![PyPI](https://img.shields.io/pypi/v/certminder?style=flat-square&logo=pypi&logoColor=white&color=3775A9)](https://pypi.org/project/certminder/)
-[![Python](https://img.shields.io/pypi/pyversions/certminder?style=flat-square&logo=python&logoColor=white&color=3776AB)](https://pypi.org/project/certminder/)
-[![Downloads](https://static.pepy.tech/badge/certminder)](https://pepy.tech/project/certminder)
-[![Stars](https://img.shields.io/github/stars/mangrisano/certminder?style=flat-square&logo=github&logoColor=white&color=181717)](https://github.com/mangrisano/certminder)
-
-**[cvewatcher](https://github.com/mangrisano/cvewatcher)** — self-hosted FastAPI service that matches your software inventory against the NIST NVD: precise CPE lookups, automatic CPE resolution and keyword fallback, severity/time triage, background monitoring and a no-build web dashboard.
-
-`docker pull micheleangrisano/cvewatcher`
-
-[![Release](https://img.shields.io/github/v/release/mangrisano/cvewatcher?style=flat-square&logo=github&logoColor=white&color=3775A9)](https://github.com/mangrisano/cvewatcher/releases)
-[![Python](https://img.shields.io/badge/python-3-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/mangrisano/cvewatcher/blob/main/pyproject.toml)
-[![Docker Pulls](https://img.shields.io/docker/pulls/micheleangrisano/cvewatcher?style=flat-square&logo=docker&logoColor=white&label=pulls&color=2496ED)](https://hub.docker.com/r/micheleangrisano/cvewatcher)
-[![Image Size](https://img.shields.io/docker/image-size/micheleangrisano/cvewatcher/latest?style=flat-square&logo=docker&logoColor=white&color=2496ED)](https://hub.docker.com/r/micheleangrisano/cvewatcher)
-[![Stars](https://img.shields.io/github/stars/mangrisano/cvewatcher?style=flat-square&logo=github&logoColor=white&color=181717)](https://github.com/mangrisano/cvewatcher)
-
-**[jpick](https://github.com/mangrisano/jpick)** — tiny `jq`-like JSON tool written in C++20: a hand-written lexer and recursive-descent parser over a `std::variant` data model. Query with object keys, array indices, iteration (`[]`) and the pipe operator (`|`); build strings with interpolation (`"\(.name)"`); compact, pretty or raw (`-r`) output; reads from stdin or a file.
-
-`brew install mangrisano/jpick/jpick`
-
-[![Release](https://img.shields.io/github/v/release/mangrisano/jpick?style=flat-square&logo=github&logoColor=white&color=3775A9)](https://github.com/mangrisano/jpick/releases)
-[![C++](https://img.shields.io/badge/C%2B%2B-20-00599C?style=flat-square&logo=cplusplus&logoColor=white)](https://github.com/mangrisano/jpick/blob/main/CMakeLists.txt)
-[![Downloads](https://img.shields.io/github/downloads/mangrisano/jpick/total?style=flat-square&logo=github&logoColor=white&label=downloads&color=181717)](https://github.com/mangrisano/jpick/releases)
-[![Stars](https://img.shields.io/github/stars/mangrisano/jpick?style=flat-square&logo=github&logoColor=white&color=181717)](https://github.com/mangrisano/jpick)
-
-<img src="https://raw.githubusercontent.com/mangrisano/jpick/main/docs/demo.gif" alt="jpick demo" width="640">
-
-**[gaze](https://github.com/mangrisano/gaze)** — small file-watcher CLI written in Go: re-runs a command whenever watched files change (like `entr`/`watchexec`). Recursive watching, debounced events, cancels the previous run on change, extension/ignore filtering and graceful Ctrl-C shutdown. Ships as prebuilt binaries and a Homebrew cask via GoReleaser.
-
-`brew install mangrisano/gaze/gaze`
-
-[![Release](https://img.shields.io/github/v/release/mangrisano/gaze?style=flat-square&logo=github&logoColor=white&color=3775A9)](https://github.com/mangrisano/gaze/releases)
-[![Go](https://img.shields.io/github/go-mod/go-version/mangrisano/gaze?style=flat-square&logo=go&logoColor=white&color=00ADD8)](https://github.com/mangrisano/gaze/blob/main/go.mod)
-[![Downloads](https://img.shields.io/github/downloads/mangrisano/gaze/total?style=flat-square&logo=github&logoColor=white&label=downloads&color=181717)](https://github.com/mangrisano/gaze/releases)
-[![Stars](https://img.shields.io/github/stars/mangrisano/gaze?style=flat-square&logo=github&logoColor=white&color=181717)](https://github.com/mangrisano/gaze)
+**[gaze](https://github.com/mangrisano/gaze)** — small file-watcher CLI in Go that re-runs a command whenever watched files change, like `entr`/`watchexec`.
 
 ---
 
