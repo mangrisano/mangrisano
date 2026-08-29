@@ -42,6 +42,8 @@ I build and ship my own tooling — small, focused, production-grade.
 
 **[gaze](https://github.com/mangrisano/gaze)** — small file-watcher CLI in Go that re-runs a command whenever watched files change, like `entr`/`watchexec`.
 
+**[hobble](https://github.com/mangrisano/hobble)** — fault-injection reverse proxy CLI in Go: inject latency, error status codes and dropped connections to test how a client handles a flaky backend.
+
 ---
 
 ### 🛠️ Tech I reach for
