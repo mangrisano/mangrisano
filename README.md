@@ -1,75 +1,85 @@
-# Hi 👋 I'm Michele Angrisano
+<div align="center">
 
-## Software Engineer — Authentication & PKI
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" alt="Michele Angrisano — Software Engineer at Namirial, PKI, Authentication and Digital Trust" width="100%">
+</picture>
 
-I build security software in **Python, C++ and TypeScript** that ships to production.
-I care about clean design, algorithms, and systems that hold up under real load.
+<br>
 
-The same **PKI / TLS** expertise runs through everything I do — from **FIDO2 and
-X.509** in the product I work on to the open-source tooling I build around
-certificate inspection, monitoring and the TLS lifecycle.
+<sub>
+  <a href="https://www.linkedin.com/in/michele-angrisano-2b812a1b8/">LinkedIn</a> ·
+  <a href="mailto:michele.angrisano@gmail.com">Email</a> ·
+  <a href="https://github.com/sponsors/mangrisano">GitHub Sponsors</a>
+</sub>
 
-- 📍 Based in Napoli, Italy
-- 🏢 Software Engineer at [Namirial](https://www.namirial.it) since 2022 — authentication & PKI
-- 🗣️ Italian (native) · English (professional)
-- 🌍 [LinkedIn](https://www.linkedin.com/in/michele-angrisano-2b812a1b8/) · ✉️ [michele.angrisano@gmail.com](mailto:michele.angrisano@gmail.com)
+</div>
 
----
+<br>
 
-### 🔐 What I work on
+### About
 
-**[Namirial SafeAccess](https://www.namirial.com/en/security/passwordless-authentication/)** — a passwordless, phishing-resistant MFA suite for enterprises, built on **FIDO2** and **PKI**, securing access to Windows workstations and web/legacy apps.
+I engineer production security software — from enterprise **passwordless authentication** and **eIDAS digital signatures** to **PKI/TLS lifecycle tooling**. I work comfortably across the stack: **Python** backend services, **C++** native modules, **Go** CLIs, and **TypeScript** integration layers.
 
-- Built core parts of the **Python backend** and **native Node/C++ modules** powering passwordless login on enterprise workstations.
-- Designed and shipped **TypeScript** modules for the web/integration layer.
-- Work hands-on with **PKI**, **X.509** and the **TLS/SSL** certificate lifecycle.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cert-dark.svg">
+    <img src="assets/cert-light.svg" alt="X.509 profile card: Michele Angrisano, Napoli IT, Namirial SafeAccess and Namirial Sign, Python, C++, Go, TypeScript, PKI, FIDO2, X.509, TLS, eIDAS, CA" width="760">
+  </picture>
+</p>
 
-Beyond the product, I build **enterprise backends in Python / FastAPI** — including **SOAP** integrations and services around **remote signing** and **Certificate Authority (CA)** infrastructure.
+### Production Work
 
----
+**[Namirial SafeAccess](https://www.namirial.com/en/security/passwordless-authentication/)** — enterprise passwordless, phishing-resistant MFA suite built on **FIDO2** and **PKI**, securing Windows workstations, web apps, and legacy environments.
 
-### 📦 Open source
+- Engineered core components of the **Python** backend and **native Node/C++** modules powering passwordless workstation login.
+- Designed and shipped **TypeScript** modules for the web and enterprise integration layer.
+- Hands-on ownership across **PKI**, **X.509**, and the **TLS/SSL** certificate lifecycle.
 
-I build and ship my own tooling — small, focused, production-grade.
+**[Namirial Sign](https://www.namirial.com/en/sign/)** — **eIDAS-compliant** electronic signature platform (advanced and qualified signatures, PAdES/CAdES/XAdES, workflow orchestration, and signing APIs) trusted by 800+ organizations worldwide.
 
-**[certinspect](https://github.com/mangrisano/certinspect)** — X.509/TLS certificate inspector: expiry, chain of trust, OCSP/CRL revocation, weak crypto and hostname match, with text/JSON/CSV/Nagios/Prometheus output.
+- Built enterprise backend services in **Python / FastAPI** powering **remote signing** workflows and **Certificate Authority (CA)** infrastructure.
+- Developed and maintained **REST** and **SOAP** integrations connecting signing engines, trust services, and enterprise clients.
 
-**[certminder](https://github.com/mangrisano/certminder)** — continuous TLS certificate monitor & alerter built on certinspect: scheduled checks, dedup and notifications (console / email / Slack / webhook).
+### Open Source
 
-**[cvewatcher](https://github.com/mangrisano/cvewatcher)** — self-hosted FastAPI service that matches your software inventory against the NIST NVD, with background monitoring and a web dashboard.
+Focused, production-grade tooling built around certificate lifecycles, security visibility, and developer workflows.
 
-**[jpick](https://github.com/mangrisano/jpick)** — tiny `jq`-like JSON query tool written in C++20.
+<p align="center">
+  <a href="https://github.com/mangrisano/certinspect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-certinspect-dark.svg"><img src="assets/card-certinspect-light.svg" alt="certinspect: X.509/TLS certificate inspector in Python" width="49%"></picture></a>
+  <a href="https://github.com/mangrisano/certminder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-certminder-dark.svg"><img src="assets/card-certminder-light.svg" alt="certminder: Continuous TLS certificate monitor and alerter in Python" width="49%"></picture></a>
+  <a href="https://github.com/mangrisano/cvewatcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cvewatcher-dark.svg"><img src="assets/card-cvewatcher-light.svg" alt="cvewatcher: Self-hosted NIST NVD vulnerability tracker in Python and FastAPI" width="49%"></picture></a>
+  <a href="https://github.com/mangrisano/jpick"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jpick-dark.svg"><img src="assets/card-jpick-light.svg" alt="jpick: Minimal jq-like JSON query CLI in C++20" width="49%"></picture></a>
+  <a href="https://github.com/mangrisano/gaze"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gaze-dark.svg"><img src="assets/card-gaze-light.svg" alt="gaze: Lightweight file-watcher CLI in Go" width="49%"></picture></a>
+  <a href="https://github.com/mangrisano/hobble"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hobble-dark.svg"><img src="assets/card-hobble-light.svg" alt="hobble: Fault-injection reverse proxy CLI in Go" width="49%"></picture></a>
+</p>
 
-**[gaze](https://github.com/mangrisano/gaze)** — small file-watcher CLI in Go that re-runs a command whenever watched files change, like `entr`/`watchexec`.
+### Technical Stack
 
-**[hobble](https://github.com/mangrisano/hobble)** — fault-injection reverse proxy CLI in Go: inject latency, error status codes and dropped connections to test how a client handles a flaky backend.
+| Area | Technologies |
+| :--- | :--- |
+| **Languages** | Python · C++ · Go · TypeScript · Node.js |
+| **Backend & APIs** | FastAPI · Django · [django-ninja-aio-crud](https://github.com/caspel26/django-ninja-aio-crud) · REST · SOAP · Microservices |
+| **Security & Trust** | PKI · X.509 · ASN.1 · TLS/SSL · mTLS / Client-Cert Auth · PKCS#12 · JOSE/JWT · FIDO2 · WebAuthn · eIDAS / Remote Signing · CA |
+| **Infrastructure & Data** | Docker · Linux · PostgreSQL · Redis |
 
----
+<br>
 
-### 🛠️ Tech I reach for
+<div align="center">
 
-- **Languages:** Python · C++ · Go · TypeScript · Node.js
-- **Backend:** FastAPI · Django · [django-ninja-aio-crud](https://github.com/caspel26/django-ninja-aio-crud) · SOAP · REST · microservices
-- **Infra & data:** Docker · Linux · PostgreSQL · Redis
-- **Domain:** PKI · X.509 · ASN.1 · TLS/SSL · client-cert auth · PKCS#12 · JOSE/JWT · FIDO2 · WebAuthn · remote signing · CA
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
+  <img src="assets/footer-light.svg" alt="Open to talking PKI, authentication, digital trust and backend systems" width="100%">
+</picture>
 
----
+<br>
 
-### 🔭 Currently
+<sub>
+  <a href="https://www.linkedin.com/in/michele-angrisano-2b812a1b8/">LinkedIn</a> ·
+  <a href="mailto:michele.angrisano@gmail.com">michele.angrisano@gmail.com</a> ·
+  <a href="https://github.com/sponsors/mangrisano">Support via GitHub Sponsors</a>
+</sub>
 
-On the open-source side, I keep building and maintaining my own **certificate-lifecycle tooling** — TLS/PKI inspection, monitoring and revocation — plus small focused utilities that scratch my own itch.
+</div>
 
----
 
-### ❤️ Support my work
-
-If my open-source tooling saves you time, you can support its continued
-development through **[GitHub Sponsors](https://github.com/sponsors/mangrisano)**.
-
-[![Sponsor](https://img.shields.io/github/sponsors/mangrisano?style=flat-square&logo=githubsponsors&logoColor=white&label=Sponsor&color=EA4AAA)](https://github.com/sponsors/mangrisano)
-[![Follow](https://img.shields.io/github/followers/mangrisano?style=flat-square&logo=github&logoColor=white&label=Follow&color=181717)](https://github.com/mangrisano)
-
----
-
-Happy to talk about **PKI, security tooling and backend systems** — reach out on
-[LinkedIn](https://www.linkedin.com/in/michele-angrisano-2b812a1b8/) or by [email](mailto:michele.angrisano@gmail.com).

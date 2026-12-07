@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Open to talking PKI, authentication, digital trust, security tooling and backend systems">
+<defs>
+  <linearGradient id="bar" x1="0" x2="1">
+    <stop offset="0" stop-color="#0d8a3e" stop-opacity="0.6"/>
+    <stop offset="1" stop-color="#0a6b30" stop-opacity="0.1"/>
+  </linearGradient>
+  <clipPath id="clip"><rect x="1" y="1" width="1198" height="70" rx="12"/></clipPath>
+</defs>
+<style>
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:15px}
+  .blink{animation:blink 1.2s steps(1) infinite}
+  @keyframes blink{0%,50%{opacity:1}50.01%,100%{opacity:0}}
+  @media (prefers-reduced-motion:reduce){.blink{animation:none}}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="72" fill="#f7fcf9"/>
+  <rect x="0" y="0" width="1200" height="2" fill="url(#bar)"/>
+  <text class="mono" x="32" y="42" xml:space="preserve"><tspan fill="#0d8a3e">$</tspan> <tspan fill="#2b5c3f">echo "Open to talking PKI, authentication, digital trust &amp; backend systems"</tspan><tspan class="blink" fill="#0d8a3e"> █</tspan></text>
+</g>
+<rect x="1" y="1" width="1198" height="70" rx="12" fill="none" stroke="#b8dec6" stroke-width="1.5"/>
+</svg>

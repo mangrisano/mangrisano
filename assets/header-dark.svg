@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Michele Angrisano — Software Engineer at Namirial, PKI, Authentication and Digital Trust">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#070c09"/>
+    <stop offset="1" stop-color="#0d1711"/>
+  </linearGradient>
+  <linearGradient id="rule" x1="0" x2="1">
+    <stop offset="0" stop-color="#33ff66"/>
+    <stop offset="1" stop-color="#15803d" stop-opacity="0.25"/>
+  </linearGradient>
+  <linearGradient id="glint" x1="0" x2="1">
+    <stop offset="0" stop-color="#33ff66" stop-opacity="0"/>
+    <stop offset="0.5" stop-color="#e4ffe9" stop-opacity="0.9"/>
+    <stop offset="1" stop-color="#33ff66" stop-opacity="0"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="0.88" cy="0.22" r="0.55">
+    <stop offset="0" stop-color="#33ff66" stop-opacity="0.14"/>
+    <stop offset="1" stop-color="#33ff66" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="dotfade" x1="0" x2="1">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+    <stop offset="0.55" stop-color="#fff" stop-opacity="1"/>
+  </linearGradient>
+  <mask id="dotmask"><rect x="620" y="0" width="580" height="300" fill="url(#dotfade)"/></mask>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.15" fill="#33ff66"/>
+  </pattern>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" fill="#33ff66" fill-opacity="0.035"/>
+  </pattern>
+  <clipPath id="clip"><rect x="1" y="1" width="1198" height="298" rx="16"/></clipPath>
+  <clipPath id="ruleclip"><rect x="72" y="244" width="240" height="2.5" rx="1.25"/></clipPath>
+</defs>
+<style>
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+  .sans{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+  .status{font-size:12px;fill:#4d8562;letter-spacing:1.2px}
+  .name{font-size:56px;font-weight:700;fill:#e4ffe9;letter-spacing:-1.4px}
+  .sub{font-size:20px;fill:#7fbf96;letter-spacing:-0.1px}
+  .role{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:18px;fill:#33ff66;opacity:0;animation:role 10.5s infinite}
+  .ch{opacity:0;animation:ch 10.5s infinite}
+  .cur{opacity:0;animation:cur 10.5s infinite}
+  .wm{font-size:11px;fill:#33ff66;opacity:0.14;letter-spacing:1px}
+  .pulse{animation:pulse 3s ease-in-out infinite}
+  .glint{animation:glint 3.8s ease-in-out infinite}
+  @keyframes role{0%{opacity:0}1.5%,30%{opacity:1}33.3%,100%{opacity:0}}
+  @keyframes ch{0%{opacity:0}0.4%,100%{opacity:1}}
+  @keyframes cur{0%,14%{opacity:0}14.01%,19%{opacity:1}19.01%,24%{opacity:0}24.01%,29%{opacity:1}29.01%,100%{opacity:0}}
+  @keyframes pulse{0%,100%{opacity:0.35}50%{opacity:1}}
+  @keyframes glint{0%{transform:translateX(-90px)}65%,100%{transform:translateX(270px)}}
+  @media (prefers-reduced-motion:reduce){.role,.ch,.cur,.pulse,.glint{animation:none}.ch{opacity:1}.r0{opacity:1}}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <rect width="1200" height="300" fill="url(#glow)"/>
+  <g mask="url(#dotmask)"><rect x="620" y="0" width="580" height="300" fill="url(#dots)" opacity="0.22"/></g>
+  <rect width="1200" height="300" fill="url(#scan)"/>
+  <rect x="0" y="0" width="1200" height="2.5" fill="url(#rule)"/>
+
+  <!-- Minimal CRT status line -->
+  <circle class="pulse" cx="78" cy="48" r="4" fill="#33ff66"/>
+  <text class="mono status" x="92" y="52">TTY0 · NAPOLI, IT · TLS 1.3 · VERIFIED</text>
+
+  <!-- Subtle X.509 cryptographic watermark on the right -->
+  <text class="mono wm" x="858" y="88">-----BEGIN CERTIFICATE-----</text>
+  <text class="mono wm" x="858" y="108">MIIBIjANBgkqhkiG9w0BAQEFAAOC</text>
+  <text class="mono wm" x="858" y="128">AQ8AMIIBCgKCAQEA7vR4mK9xP2nL</text>
+  <text class="mono wm" x="858" y="148">9dF2cQ8wX1mN6zK4vB7tJ3hG5yS0</text>
+  <text class="mono wm" x="858" y="168">pL8qR2wE6nT1uV4xZ9cM3bN7kW5j</text>
+  <text class="mono wm" x="858" y="188">aH4fD2gS9jK1lP6oI8uY3tR5eW2q</text>
+  <text class="mono wm" x="858" y="208">-----END CERTIFICATE-----</text>
+
+  <!-- Main typography -->
+  <text class="sans name" x="72" y="128">Michele Angrisano</text>
+  <text class="sans sub" x="72" y="168">Software Engineer @ Namirial — PKI, Authentication &amp; Digital Trust</text>
+
+  <text class="role r0" style="animation-delay:0.00s" x="72" y="218"><tspan class="ch" style="animation-delay:0.000s">&gt;</tspan><tspan class="ch" style="animation-delay:0.042s"> </tspan><tspan class="ch" style="animation-delay:0.084s">P</tspan><tspan class="ch" style="animation-delay:0.126s">a</tspan><tspan class="ch" style="animation-delay:0.168s">s</tspan><tspan class="ch" style="animation-delay:0.210s">s</tspan><tspan class="ch" style="animation-delay:0.252s">w</tspan><tspan class="ch" style="animation-delay:0.294s">o</tspan><tspan class="ch" style="animation-delay:0.336s">r</tspan><tspan class="ch" style="animation-delay:0.378s">d</tspan><tspan class="ch" style="animation-delay:0.420s">l</tspan><tspan class="ch" style="animation-delay:0.462s">e</tspan><tspan class="ch" style="animation-delay:0.504s">s</tspan><tspan class="ch" style="animation-delay:0.546s">s</tspan><tspan class="ch" style="animation-delay:0.588s"> </tspan><tspan class="ch" style="animation-delay:0.630s">M</tspan><tspan class="ch" style="animation-delay:0.672s">F</tspan><tspan class="ch" style="animation-delay:0.714s">A</tspan><tspan class="ch" style="animation-delay:0.756s"> </tspan><tspan class="ch" style="animation-delay:0.798s">·</tspan><tspan class="ch" style="animation-delay:0.840s"> </tspan><tspan class="ch" style="animation-delay:0.882s">F</tspan><tspan class="ch" style="animation-delay:0.924s">I</tspan><tspan class="ch" style="animation-delay:0.966s">D</tspan><tspan class="ch" style="animation-delay:1.008s">O</tspan><tspan class="ch" style="animation-delay:1.050s">2</tspan><tspan class="ch" style="animation-delay:1.092s"> </tspan><tspan class="ch" style="animation-delay:1.134s">·</tspan><tspan class="ch" style="animation-delay:1.176s"> </tspan><tspan class="ch" style="animation-delay:1.218s">X</tspan><tspan class="ch" style="animation-delay:1.260s">.</tspan><tspan class="ch" style="animation-delay:1.302s">5</tspan><tspan class="ch" style="animation-delay:1.344s">0</tspan><tspan class="ch" style="animation-delay:1.386s">9</tspan><tspan class="ch" style="animation-delay:1.428s"> </tspan><tspan class="ch" style="animation-delay:1.470s">·</tspan><tspan class="ch" style="animation-delay:1.512s"> </tspan><tspan class="ch" style="animation-delay:1.554s">e</tspan><tspan class="ch" style="animation-delay:1.596s">I</tspan><tspan class="ch" style="animation-delay:1.638s">D</tspan><tspan class="ch" style="animation-delay:1.680s">A</tspan><tspan class="ch" style="animation-delay:1.722s">S</tspan><tspan class="cur" style="animation-delay:0.00s"> █</tspan></text><text class="role" style="animation-delay:3.50s" x="72" y="218"><tspan class="ch" style="animation-delay:3.500s">&gt;</tspan><tspan class="ch" style="animation-delay:3.542s"> </tspan><tspan class="ch" style="animation-delay:3.584s">P</tspan><tspan class="ch" style="animation-delay:3.626s">y</tspan><tspan class="ch" style="animation-delay:3.668s">t</tspan><tspan class="ch" style="animation-delay:3.710s">h</tspan><tspan class="ch" style="animation-delay:3.752s">o</tspan><tspan class="ch" style="animation-delay:3.794s">n</tspan><tspan class="ch" style="animation-delay:3.836s"> </tspan><tspan class="ch" style="animation-delay:3.878s">·</tspan><tspan class="ch" style="animation-delay:3.920s"> </tspan><tspan class="ch" style="animation-delay:3.962s">C</tspan><tspan class="ch" style="animation-delay:4.004s">+</tspan><tspan class="ch" style="animation-delay:4.046s">+</tspan><tspan class="ch" style="animation-delay:4.088s"> </tspan><tspan class="ch" style="animation-delay:4.130s">·</tspan><tspan class="ch" style="animation-delay:4.172s"> </tspan><tspan class="ch" style="animation-delay:4.214s">G</tspan><tspan class="ch" style="animation-delay:4.256s">o</tspan><tspan class="ch" style="animation-delay:4.298s"> </tspan><tspan class="ch" style="animation-delay:4.340s">·</tspan><tspan class="ch" style="animation-delay:4.382s"> </tspan><tspan class="ch" style="animation-delay:4.424s">T</tspan><tspan class="ch" style="animation-delay:4.466s">y</tspan><tspan class="ch" style="animation-delay:4.508s">p</tspan><tspan class="ch" style="animation-delay:4.550s">e</tspan><tspan class="ch" style="animation-delay:4.592s">S</tspan><tspan class="ch" style="animation-delay:4.634s">c</tspan><tspan class="ch" style="animation-delay:4.676s">r</tspan><tspan class="ch" style="animation-delay:4.718s">i</tspan><tspan class="ch" style="animation-delay:4.760s">p</tspan><tspan class="ch" style="animation-delay:4.802s">t</tspan><tspan class="cur" style="animation-delay:3.50s"> █</tspan></text><text class="role" style="animation-delay:7.00s" x="72" y="218"><tspan class="ch" style="animation-delay:7.000s">&gt;</tspan><tspan class="ch" style="animation-delay:7.042s"> </tspan><tspan class="ch" style="animation-delay:7.084s">N</tspan><tspan class="ch" style="animation-delay:7.126s">a</tspan><tspan class="ch" style="animation-delay:7.168s">m</tspan><tspan class="ch" style="animation-delay:7.210s">i</tspan><tspan class="ch" style="animation-delay:7.252s">r</tspan><tspan class="ch" style="animation-delay:7.294s">i</tspan><tspan class="ch" style="animation-delay:7.336s">a</tspan><tspan class="ch" style="animation-delay:7.378s">l</tspan><tspan class="ch" style="animation-delay:7.420s"> </tspan><tspan class="ch" style="animation-delay:7.462s">S</tspan><tspan class="ch" style="animation-delay:7.504s">a</tspan><tspan class="ch" style="animation-delay:7.546s">f</tspan><tspan class="ch" style="animation-delay:7.588s">e</tspan><tspan class="ch" style="animation-delay:7.630s">A</tspan><tspan class="ch" style="animation-delay:7.672s">c</tspan><tspan class="ch" style="animation-delay:7.714s">c</tspan><tspan class="ch" style="animation-delay:7.756s">e</tspan><tspan class="ch" style="animation-delay:7.798s">s</tspan><tspan class="ch" style="animation-delay:7.840s">s</tspan><tspan class="ch" style="animation-delay:7.882s"> </tspan><tspan class="ch" style="animation-delay:7.924s">&amp;</tspan><tspan class="ch" style="animation-delay:7.966s"> </tspan><tspan class="ch" style="animation-delay:8.008s">N</tspan><tspan class="ch" style="animation-delay:8.050s">a</tspan><tspan class="ch" style="animation-delay:8.092s">m</tspan><tspan class="ch" style="animation-delay:8.134s">i</tspan><tspan class="ch" style="animation-delay:8.176s">r</tspan><tspan class="ch" style="animation-delay:8.218s">i</tspan><tspan class="ch" style="animation-delay:8.260s">a</tspan><tspan class="ch" style="animation-delay:8.302s">l</tspan><tspan class="ch" style="animation-delay:8.344s"> </tspan><tspan class="ch" style="animation-delay:8.386s">S</tspan><tspan class="ch" style="animation-delay:8.428s">i</tspan><tspan class="ch" style="animation-delay:8.470s">g</tspan><tspan class="ch" style="animation-delay:8.512s">n</tspan><tspan class="cur" style="animation-delay:7.00s"> █</tspan></text>
+
+  <rect x="72" y="244" width="240" height="2.5" rx="1.25" fill="url(#rule)"/>
+  <g clip-path="url(#ruleclip)"><rect class="glint" x="72" y="243" width="80" height="5" fill="url(#glint)"/></g>
+</g>
+<rect x="1" y="1" width="1198" height="298" rx="16" fill="none" stroke="#1b3b28" stroke-width="1.5"/>
+</svg>

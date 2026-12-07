@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 180" width="580" height="180" role="img" aria-label="certminder: Continuous TLS certificate monitor &amp; alerter built on certinspect — scheduled checks, dedup &amp; Slack/email.">
+<defs>
+  <linearGradient id="bar" x1="0" x2="1">
+    <stop offset="0" stop-color="#0d8a3e"/>
+    <stop offset="1" stop-color="#0a6b30" stop-opacity="0.15"/>
+  </linearGradient>
+  <radialGradient id="glow" cx="1" cy="0" r="0.85">
+    <stop offset="0" stop-color="#0d8a3e" stop-opacity="0.10"/>
+    <stop offset="1" stop-color="#0d8a3e" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" fill="#0d8a3e" fill-opacity="0.025"/>
+  </pattern>
+  <clipPath id="clip"><rect x="1" y="1" width="578" height="178" rx="14"/></clipPath>
+</defs>
+<style>
+  .sans{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+  .num{font-size:12px;fill:#4f8063;letter-spacing:1px}
+  .name{font-size:24px;font-weight:700;fill:#0c2416;letter-spacing:-0.4px}
+  .desc{font-size:14.5px;fill:#2b5c3f}
+  .tag{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:11px;font-weight:600;letter-spacing:0.6px}
+  .arrow{fill:none;stroke:#0d8a3e;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="580" height="180" fill="#f7fcf9"/>
+  <rect width="580" height="180" fill="url(#glow)"/>
+  <rect width="580" height="180" fill="url(#scan)"/>
+  <rect x="0" y="0" width="580" height="2.5" fill="url(#bar)"/>
+</g>
+<rect x="1" y="1" width="578" height="178" rx="14" fill="none" stroke="#b8dec6" stroke-width="1.5"/>
+<text class="mono num" x="28" y="34">02</text>
+<text class="sans name" x="28" y="70">certminder</text>
+<text class="sans desc" x="28" y="96">Continuous TLS certificate monitor &amp; alerter built on</text>
+<text class="sans desc" x="28" y="116">certinspect — scheduled checks, dedup &amp; Slack/email.</text>
+<rect x="28" y="132" width="70" height="24" rx="5" fill="#e4f4ea" stroke="#b4dec4" stroke-width="1"/><text class="tag" x="63.0" y="148" text-anchor="middle" fill="#0a5c2a">PYTHON</text><rect x="106" y="132" width="102" height="24" rx="5" fill="#e4f4ea" stroke="#b4dec4" stroke-width="1"/><text class="tag" x="157.0" y="148" text-anchor="middle" fill="#166534">MONITORING</text>
+<path class="arrow" d="M538 34 L552 20 M541 20 H552 V31"/>
+</svg>
