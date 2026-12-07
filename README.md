@@ -23,12 +23,19 @@ Based in **Napoli, Italy** (Italian native · English professional), I design an
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/chain-dark.svg">
-    <img src="assets/chain-light.svg" alt="Engineering focus as a PKI trust chain: Root 01 Authentication and MFA (Namirial SafeAccess), Intermediate 02 Digital Signatures (Namirial Sign), Leaf 03 Security and TLS Tooling (Open Source)" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/cert-dark.svg">
+    <img src="assets/cert-light.svg" alt="X.509 profile card: Michele Angrisano, Napoli IT, Namirial SafeAccess and Namirial Sign, Python, C++, Go, TypeScript, PKI, FIDO2, X.509, TLS, eIDAS, CA" width="760">
   </picture>
 </p>
 
 ### Production Work
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/chain-dark.svg">
+    <img src="assets/chain-light.svg" alt="Engineering focus as a PKI trust chain: Root 01 Authentication and MFA (Namirial SafeAccess), Intermediate 02 Digital Signatures (Namirial Sign), Leaf 03 Security and TLS Tooling (Open Source)" width="100%">
+  </picture>
+</p>
 
 **[Namirial SafeAccess](https://www.namirial.com/en/security/passwordless-authentication/)** — enterprise passwordless, phishing-resistant MFA suite built on **FIDO2** and **PKI**, securing Windows workstations, web apps, and legacy environments.
 

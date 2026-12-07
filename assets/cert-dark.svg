@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 282" width="820" height="282" role="img" aria-label="X.509 profile card for Michele Angrisano: Namirial SafeAccess and Namirial Sign, Python, C++, Go, TypeScript, PKI, FIDO2, X.509, TLS, eIDAS, CA">
+<defs>
+  <linearGradient id="bar" x1="0" x2="1">
+    <stop offset="0" stop-color="#33ff66"/>
+    <stop offset="1" stop-color="#15803d" stop-opacity="0.35"/>
+  </linearGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" fill="#33ff66" fill-opacity="0.035"/>
+  </pattern>
+  <clipPath id="clip"><rect x="1" y="1" width="818" height="280" rx="14"/></clipPath>
+</defs>
+<style>
+  .l{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:15px}
+  .chrome{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:12px;fill:#4d8562}
+  .badge{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:11px;font-weight:600;fill:#33ff66;letter-spacing:0.8px}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="820" height="282" fill="#0b130e"/>
+  <rect width="820" height="282" fill="url(#scan)"/>
+  <rect x="0" y="0" width="820" height="2.5" fill="url(#bar)"/>
+  <rect x="0" y="2.5" width="820" height="42" fill="#101e16"/>
+  <line x1="0" y1="44.5" x2="820" y2="44.5" stroke="#1b3b28" stroke-width="1"/>
+  <text class="chrome" x="24" y="28">$ openssl x509 -in michele.pem -noout -text</text>
+  <rect x="708" y="13" width="88" height="22" rx="4" fill="#112419" stroke="#1f4730" stroke-width="1"/>
+  <text class="badge" x="752" y="27.5" text-anchor="middle">VERIFIED</text>
+  <text class="l" x="32" y="88" xml:space="preserve"><tspan fill="#33ff66">Certificate:</tspan></text><text class="l" x="32" y="116" xml:space="preserve">    <tspan fill="#4d8562">Subject:      </tspan><tspan fill="#e4ffe9">CN=Michele Angrisano, L=Napoli, C=IT</tspan></text><text class="l" x="32" y="143" xml:space="preserve">    <tspan fill="#4d8562">Organization: </tspan><tspan fill="#e4ffe9">Namirial (2022–present)</tspan></text><text class="l" x="32" y="170" xml:space="preserve">    <tspan fill="#4d8562">Products:     </tspan><tspan fill="#e4ffe9">Namirial SafeAccess · Namirial Sign</tspan></text><text class="l" x="32" y="197" xml:space="preserve">    <tspan fill="#4d8562">Stack:        </tspan><tspan fill="#e4ffe9">Python · C++ · Go · TypeScript</tspan></text><text class="l" x="32" y="224" xml:space="preserve">    <tspan fill="#4d8562">Domain:       </tspan><tspan fill="#e4ffe9">PKI · FIDO2 · X.509 · TLS · eIDAS · CA</tspan></text><text class="l" x="32" y="251" xml:space="preserve">    <tspan fill="#4d8562">Languages:    </tspan><tspan fill="#e4ffe9">Italian (native) · English (professional)</tspan></text>
+</g>
+<rect x="1" y="1" width="818" height="280" rx="14" fill="none" stroke="#1b3b28" stroke-width="1.5"/>
+</svg>

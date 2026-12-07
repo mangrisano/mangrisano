@@ -169,6 +169,62 @@ def build_header(mode: str) -> str:
 '''
 
 
+def build_cert_card(mode: str) -> str:
+    t = THEMES[mode]
+    rows = [
+        ("Subject", "CN=Michele Angrisano, L=Napoli, C=IT"),
+        ("Organization", "Namirial (2022–present)"),
+        ("Products", "Namirial SafeAccess · Namirial Sign"),
+        ("Stack", "Python · C++ · Go · TypeScript"),
+        ("Domain", "PKI · FIDO2 · X.509 · TLS · eIDAS · CA"),
+        ("Languages", "Italian (native) · English (professional)"),
+    ]
+    lines_svg = []
+    lines_svg.append(
+        f'<text class="l" x="32" y="88" xml:space="preserve">'
+        f'<tspan fill="{t["accent"]}">Certificate:</tspan></text>'
+    )
+    for idx, (k, v) in enumerate(rows):
+        y = 116 + idx * 27
+        key_padded = f"{k + ':':<14}"
+        lines_svg.append(
+            f'<text class="l" x="32" y="{y}" xml:space="preserve">'
+            f'    <tspan fill="{t["text_muted"]}">{escape(key_padded)}</tspan>'
+            f'<tspan fill="{t["text_primary"]}">{escape(v)}</tspan></text>'
+        )
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 282" width="820" height="282" role="img" aria-label="X.509 profile card for Michele Angrisano: Namirial SafeAccess and Namirial Sign, Python, C++, Go, TypeScript, PKI, FIDO2, X.509, TLS, eIDAS, CA">
+<defs>
+  <linearGradient id="bar" x1="0" x2="1">
+    <stop offset="0" stop-color="{t['accent']}"/>
+    <stop offset="1" stop-color="{t['accent_dim']}" stop-opacity="0.35"/>
+  </linearGradient>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+    <rect width="4" height="1" fill="{t['scanline']}" fill-opacity="{t['scanline_opacity']}"/>
+  </pattern>
+  <clipPath id="clip"><rect x="1" y="1" width="818" height="280" rx="14"/></clipPath>
+</defs>
+<style>
+  .l{{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:15px}}
+  .chrome{{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:12px;fill:{t['text_muted']}}}
+  .badge{{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:11px;font-weight:600;fill:{t['accent']};letter-spacing:0.8px}}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="820" height="282" fill="{t['surface']}"/>
+  <rect width="820" height="282" fill="url(#scan)"/>
+  <rect x="0" y="0" width="820" height="2.5" fill="url(#bar)"/>
+  <rect x="0" y="2.5" width="820" height="42" fill="{t['surface_alt']}"/>
+  <line x1="0" y1="44.5" x2="820" y2="44.5" stroke="{t['border']}" stroke-width="1"/>
+  <text class="chrome" x="24" y="28">$ openssl x509 -in michele.pem -noout -text</text>
+  <rect x="708" y="13" width="88" height="22" rx="4" fill="{t['pill_bg']}" stroke="{t['pill_border']}" stroke-width="1"/>
+  <text class="badge" x="752" y="27.5" text-anchor="middle">VERIFIED</text>
+  {''.join(lines_svg)}
+</g>
+<rect x="1" y="1" width="818" height="280" rx="14" fill="none" stroke="{t['border']}" stroke-width="1.5"/>
+</svg>
+'''
+
+
 def build_trust_chain(mode: str) -> str:
     t = THEMES[mode]
     nodes = [
@@ -398,6 +454,7 @@ def main() -> None:
     ASSETS.mkdir(parents=True, exist_ok=True)
     for mode in ("dark", "light"):
         (ASSETS / f"header-{mode}.svg").write_text(build_header(mode), encoding="utf-8")
+        (ASSETS / f"cert-{mode}.svg").write_text(build_cert_card(mode), encoding="utf-8")
         (ASSETS / f"chain-{mode}.svg").write_text(build_trust_chain(mode), encoding="utf-8")
         (ASSETS / f"footer-{mode}.svg").write_text(build_footer(mode), encoding="utf-8")
         for proj in PROJECTS:
