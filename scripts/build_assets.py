@@ -169,61 +169,94 @@ def build_header(mode: str) -> str:
 '''
 
 
-def build_cert_card(mode: str) -> str:
+def build_trust_chain(mode: str) -> str:
     t = THEMES[mode]
-    rows = [
-        ("Subject", "CN=Michele Angrisano, L=Napoli, C=IT"),
-        ("Organization", "Namirial (2022–present)"),
-        ("Products", "Namirial SafeAccess · Namirial Sign"),
-        ("Stack", "Python · C++ · Go · TypeScript"),
-        ("Domain", "PKI · FIDO2 · X.509 · TLS · eIDAS · CA"),
-        ("Languages", "Italian (native) · English (professional)"),
+    nodes = [
+        {
+            "step": "ROOT · 01",
+            "title": "Authentication & MFA",
+            "org": "Namirial SafeAccess",
+            "line1": "Passwordless FIDO2 & PKI login",
+            "line2": "for enterprise workstations & web.",
+            "stack": "Python · C++/Node · TypeScript",
+        },
+        {
+            "step": "INTERMEDIATE · 02",
+            "title": "Digital Signatures",
+            "org": "Namirial Sign (eIDAS)",
+            "line1": "Remote signing, CA infrastructure,",
+            "line2": "and enterprise REST/SOAP APIs.",
+            "stack": "Python · FastAPI · X.509 · CA",
+        },
+        {
+            "step": "LEAF · 03",
+            "title": "Security & TLS Tooling",
+            "org": "Open Source",
+            "line1": "Certificate inspection, monitoring,",
+            "line2": "CVE tracking & resilience CLIs.",
+            "stack": "Python · C++20 · Go",
+        },
     ]
-    lines_svg = []
-    lines_svg.append(
-        f'<text class="l" style="animation-delay:0.15s" x="32" y="88" xml:space="preserve">'
-        f'<tspan fill="{t["accent"]}">Certificate:</tspan></text>'
-    )
-    for idx, (k, v) in enumerate(rows):
-        y = 116 + idx * 27
-        delay = 0.28 + idx * 0.14
-        key_padded = f"{k + ':':<14}"
-        lines_svg.append(
-            f'<text class="l" style="animation-delay:{delay:.2f}s" x="32" y="{y}" xml:space="preserve">'
-            f'    <tspan fill="{t["text_muted"]}">{escape(key_padded)}</tspan>'
-            f'<tspan fill="{t["text_primary"]}">{escape(v)}</tspan></text>'
+
+    card_w = 356
+    card_h = 186
+    gap = 66
+    y0 = 14
+    xs = [0, card_w + gap, (card_w + gap) * 2]
+
+    cards_svg = []
+    for i, node in enumerate(nodes):
+        x = xs[i]
+        delay = i * 0.16
+        cards_svg.append(
+            f'<g class="node" style="animation-delay:{delay:.2f}s">'
+            f'<rect x="{x + 1}" y="{y0 + 1}" width="{card_w - 2}" height="{card_h - 2}" rx="12" fill="{t["surface"]}" stroke="{t["border"]}" stroke-width="1.5"/>'
+            f'<rect x="{x + 1}" y="{y0 + 1}" width="{card_w - 2}" height="3" rx="1.5" fill="url(#bar)"/>'
+            f'<text class="mono step" x="{x + 22}" y="{y0 + 30}">{escape(node["step"])}</text>'
+            f'<text class="sans title" x="{x + 22}" y="{y0 + 60}">{escape(node["title"])}</text>'
+            f'<text class="mono org" x="{x + 22}" y="{y0 + 82}">{escape(node["org"])}</text>'
+            f'<text class="sans desc" x="{x + 22}" y="{y0 + 112}">{escape(node["line1"])}</text>'
+            f'<text class="sans desc" x="{x + 22}" y="{y0 + 132}">{escape(node["line2"])}</text>'
+            f'<line x1="{x + 22}" y1="{y0 + 150}" x2="{x + card_w - 22}" y2="{y0 + 150}" stroke="{t["border"]}" stroke-width="1"/>'
+            f'<text class="mono stack" x="{x + 22}" y="{y0 + 170}">{escape(node["stack"])}</text>'
+            f'</g>'
         )
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 282" width="820" height="282" role="img" aria-label="X.509 profile card for Michele Angrisano: Namirial SafeAccess and Namirial Sign, Python, C++, Go, TypeScript, PKI, FIDO2, X.509, TLS, eIDAS, CA">
+    # Connectors between nodes (trust chain links)
+    cy = y0 + card_h // 2
+    links_svg = []
+    for idx in range(2):
+        x1 = xs[idx] + card_w + 6
+        x2 = xs[idx + 1] - 8
+        xm = (x1 + x2) / 2
+        links_svg.append(
+            f'<line x1="{x1}" y1="{cy}" x2="{x2}" y2="{cy}" stroke="{t["border_bright"]}" stroke-width="1.5" stroke-dasharray="4 4"/>'
+            f'<path d="M{x2 - 6} {cy - 5} L{x2} {cy} L{x2 - 6} {cy + 5}" fill="none" stroke="{t["accent"]}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>'
+            f'<circle class="sig" style="animation-delay:{idx * 1.4:.1f}s" cx="{xm:.1f}" cy="{cy}" r="3" fill="{t["accent"]}"/>'
+        )
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 214" width="1200" height="214" role="img" aria-label="Trust chain of engineering focus: 01 Authentication and MFA at Namirial SafeAccess, 02 Digital Signatures at Namirial Sign, 03 Security and TLS Tooling in Open Source">
 <defs>
   <linearGradient id="bar" x1="0" x2="1">
     <stop offset="0" stop-color="{t['accent']}"/>
-    <stop offset="1" stop-color="{t['accent_dim']}" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="{t['accent_dim']}" stop-opacity="0.2"/>
   </linearGradient>
-  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-    <rect width="4" height="1" fill="{t['scanline']}" fill-opacity="{t['scanline_opacity']}"/>
-  </pattern>
-  <clipPath id="clip"><rect x="1" y="1" width="818" height="280" rx="14"/></clipPath>
 </defs>
 <style>
-  .l{{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:15px;opacity:0;animation:in 0.45s ease-out forwards}}
-  .chrome{{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:12px;fill:{t['text_muted']}}}
-  .badge{{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:11px;font-weight:600;fill:{t['accent']};letter-spacing:0.8px}}
-  @keyframes in{{from{{opacity:0;transform:translateX(-6px)}}to{{opacity:1;transform:none}}}}
-  @media (prefers-reduced-motion:reduce){{.l{{animation:none;opacity:1}}}}
+  .sans{{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}}
+  .mono{{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}}
+  .step{{font-size:11px;fill:{t['text_muted']};letter-spacing:1.2px}}
+  .title{{font-size:21px;font-weight:700;fill:{t['text_primary']};letter-spacing:-0.3px}}
+  .org{{font-size:12.5px;fill:{t['accent']}}}
+  .desc{{font-size:13.5px;fill:{t['text_secondary']}}}
+  .stack{{font-size:11.5px;fill:{t['text_muted']}}}
+  .node{{opacity:1}}
+  .sig{{opacity:0.25;animation:sig 2.8s ease-in-out infinite}}
+  @keyframes sig{{0%,100%{{opacity:0.2}}50%{{opacity:1}}}}
+  @media (prefers-reduced-motion:reduce){{.sig{{animation:none;opacity:1}}}}
 </style>
-<g clip-path="url(#clip)">
-  <rect width="820" height="282" fill="{t['surface']}"/>
-  <rect width="820" height="282" fill="url(#scan)"/>
-  <rect x="0" y="0" width="820" height="2.5" fill="url(#bar)"/>
-  <rect x="0" y="2.5" width="820" height="42" fill="{t['surface_alt']}"/>
-  <line x1="0" y1="44.5" x2="820" y2="44.5" stroke="{t['border']}" stroke-width="1"/>
-  <text class="chrome" x="24" y="28">$ openssl x509 -in michele.pem -noout -text</text>
-  <rect x="708" y="13" width="88" height="22" rx="4" fill="{t['pill_bg']}" stroke="{t['pill_border']}" stroke-width="1"/>
-  <text class="badge" x="752" y="27.5" text-anchor="middle">VERIFIED</text>
-  {''.join(lines_svg)}
-</g>
-<rect x="1" y="1" width="818" height="280" rx="14" fill="none" stroke="{t['border']}" stroke-width="1.5"/>
+{''.join(links_svg)}
+{''.join(cards_svg)}
 </svg>
 '''
 
@@ -365,7 +398,7 @@ def main() -> None:
     ASSETS.mkdir(parents=True, exist_ok=True)
     for mode in ("dark", "light"):
         (ASSETS / f"header-{mode}.svg").write_text(build_header(mode), encoding="utf-8")
-        (ASSETS / f"cert-{mode}.svg").write_text(build_cert_card(mode), encoding="utf-8")
+        (ASSETS / f"chain-{mode}.svg").write_text(build_trust_chain(mode), encoding="utf-8")
         (ASSETS / f"footer-{mode}.svg").write_text(build_footer(mode), encoding="utf-8")
         for proj in PROJECTS:
             (ASSETS / f"card-{proj['slug']}-{mode}.svg").write_text(

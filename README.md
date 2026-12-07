@@ -17,14 +17,14 @@
 
 <br>
 
-### About
+### Overview
 
-I engineer production security software — from enterprise **passwordless authentication** and **eIDAS digital signatures** to **PKI/TLS lifecycle tooling**. I work comfortably across the stack: **Python** backend services, **C++** native modules, **Go** CLIs, and **TypeScript** integration layers.
+Based in **Napoli, Italy** (Italian native · English professional), I design and ship security-critical software at **[Namirial](https://www.namirial.com/en/)** since 2022. My work sits at the intersection of **cryptographic identity, passwordless authentication, and enterprise backend architecture** — moving cleanly between **Python**, **C++**, **Go**, and **TypeScript**.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cert-dark.svg">
-    <img src="assets/cert-light.svg" alt="X.509 profile card: Michele Angrisano, Napoli IT, Namirial SafeAccess and Namirial Sign, Python, C++, Go, TypeScript, PKI, FIDO2, X.509, TLS, eIDAS, CA" width="760">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/chain-dark.svg">
+    <img src="assets/chain-light.svg" alt="Engineering focus as a PKI trust chain: Root 01 Authentication and MFA (Namirial SafeAccess), Intermediate 02 Digital Signatures (Namirial Sign), Leaf 03 Security and TLS Tooling (Open Source)" width="100%">
   </picture>
 </p>
 
