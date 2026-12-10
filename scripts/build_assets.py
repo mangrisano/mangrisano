@@ -248,9 +248,9 @@ def build_trust_chain(mode: str) -> str:
             "step": "LEAF · 03",
             "title": "Security & TLS Tooling",
             "org": "Open Source",
-            "line1": "Certificate inspection, monitoring,",
-            "line2": "CVE tracking & resilience CLIs.",
-            "stack": "Python · C++20 · Go",
+            "line1": "PAdES signing, TLS inspection,",
+            "line2": "monitoring, CVE tracking & CLIs.",
+            "stack": "TypeScript · Python · C++20 · Go",
         },
     ]
 
@@ -319,8 +319,16 @@ def build_trust_chain(mode: str) -> str:
 
 PROJECTS = [
     {
-        "slug": "certinspect",
+        "slug": "node-pades",
         "num": "01",
+        "name": "node-pades",
+        "line1": "Zero-dependency PAdES (B-B to B-LTA) & PDF/A-safe",
+        "line2": "PDF signing library with async signers & verification.",
+        "tags": ["TYPESCRIPT", "PADES / EIDAS"],
+    },
+    {
+        "slug": "certinspect",
+        "num": "02",
         "name": "certinspect",
         "line1": "X.509/TLS certificate inspector: expiry, trust chain,",
         "line2": "OCSP/CRL revocation, weak crypto & Prometheus output.",
@@ -328,7 +336,7 @@ PROJECTS = [
     },
     {
         "slug": "certminder",
-        "num": "02",
+        "num": "03",
         "name": "certminder",
         "line1": "Continuous TLS certificate monitor & alerter built on",
         "line2": "certinspect — scheduled checks, dedup & Slack/email.",
@@ -336,7 +344,7 @@ PROJECTS = [
     },
     {
         "slug": "cvewatcher",
-        "num": "03",
+        "num": "04",
         "name": "cvewatcher",
         "line1": "Self-hosted NIST NVD vulnerability tracker matching",
         "line2": "software inventory against CVEs, with web dashboard.",
@@ -344,7 +352,7 @@ PROJECTS = [
     },
     {
         "slug": "jpick",
-        "num": "04",
+        "num": "05",
         "name": "jpick",
         "line1": "Minimal, jq-like JSON query CLI written in C++20.",
         "line2": "Focused, fast, and built for everyday pipelines.",
@@ -352,7 +360,7 @@ PROJECTS = [
     },
     {
         "slug": "gaze",
-        "num": "05",
+        "num": "06",
         "name": "gaze",
         "line1": "Lightweight file-watcher CLI that re-runs commands",
         "line2": "whenever watched files change, like entr / watchexec.",
@@ -360,7 +368,7 @@ PROJECTS = [
     },
     {
         "slug": "hobble",
-        "num": "06",
+        "num": "07",
         "name": "hobble",
         "line1": "Fault-injection reverse proxy CLI: inject latency,",
         "line2": "HTTP errors, and dropped connections for testing.",

@@ -53,6 +53,7 @@ Based in **Napoli, Italy** (Italian native · English professional), I design an
 Focused, production-grade tooling built around certificate lifecycles, security visibility, and developer workflows.
 
 <p align="center">
+  <a href="https://github.com/mangrisano/node-pades"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-node-pades-dark.svg"><img src="assets/card-node-pades-light.svg" alt="node-pades: Zero-dependency Node.js TypeScript library for PAdES (B-B to B-LTA) and PDF/A-safe digital signatures" width="49%"></picture></a>
   <a href="https://github.com/mangrisano/certinspect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-certinspect-dark.svg"><img src="assets/card-certinspect-light.svg" alt="certinspect: X.509/TLS certificate inspector in Python" width="49%"></picture></a>
   <a href="https://github.com/mangrisano/certminder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-certminder-dark.svg"><img src="assets/card-certminder-light.svg" alt="certminder: Continuous TLS certificate monitor and alerter in Python" width="49%"></picture></a>
   <a href="https://github.com/mangrisano/cvewatcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cvewatcher-dark.svg"><img src="assets/card-cvewatcher-light.svg" alt="cvewatcher: Self-hosted NIST NVD vulnerability tracker in Python and FastAPI" width="49%"></picture></a>
@@ -67,7 +68,7 @@ Focused, production-grade tooling built around certificate lifecycles, security 
 | :--- | :--- |
 | **Languages** | Python · C++ · Go · TypeScript · Node.js |
 | **Backend & APIs** | FastAPI · Django · [django-ninja-aio-crud](https://github.com/caspel26/django-ninja-aio-crud) · REST · SOAP · Microservices |
-| **Security & Trust** | PKI · X.509 · ASN.1 · TLS/SSL · mTLS / Client-Cert Auth · PKCS#12 · JOSE/JWT · FIDO2 · WebAuthn · eIDAS / Remote Signing · CA |
+| **Security & Trust** | PKI · X.509 · ASN.1 · TLS/SSL · mTLS / Client-Cert Auth · PKCS#12 · JOSE/JWT · FIDO2 · WebAuthn · eIDAS / PAdES / Remote Signing · CA |
 | **Infrastructure & Data** | Docker · Linux · PostgreSQL · Redis |
 
 <br>

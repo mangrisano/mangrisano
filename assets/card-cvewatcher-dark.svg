@@ -29,7 +29,7 @@
   <rect x="0" y="0" width="580" height="2.5" fill="url(#bar)"/>
 </g>
 <rect x="1" y="1" width="578" height="178" rx="14" fill="none" stroke="#1b3b28" stroke-width="1.5"/>
-<text class="mono num" x="28" y="34">03</text>
+<text class="mono num" x="28" y="34">04</text>
 <text class="sans name" x="28" y="70">cvewatcher</text>
 <text class="sans desc" x="28" y="96">Self-hosted NIST NVD vulnerability tracker matching</text>
 <text class="sans desc" x="28" y="116">software inventory against CVEs, with web dashboard.</text>
