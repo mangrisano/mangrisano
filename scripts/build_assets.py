@@ -327,8 +327,16 @@ PROJECTS = [
         "tags": ["TYPESCRIPT", "PADES / EIDAS"],
     },
     {
-        "slug": "certinspect",
+        "slug": "eidas-csc",
         "num": "02",
+        "name": "eidas-csc",
+        "line1": "Zero-dependency CSC API v2 client for Node.js with",
+        "line2": "QTSP remote signing & optional node-pades adapter.",
+        "tags": ["TYPESCRIPT", "CSC V2 / EIDAS"],
+    },
+    {
+        "slug": "certinspect",
+        "num": "03",
         "name": "certinspect",
         "line1": "X.509/TLS certificate inspector: expiry, trust chain,",
         "line2": "OCSP/CRL revocation, weak crypto & Prometheus output.",
@@ -336,7 +344,7 @@ PROJECTS = [
     },
     {
         "slug": "certminder",
-        "num": "03",
+        "num": "04",
         "name": "certminder",
         "line1": "Continuous TLS certificate monitor & alerter built on",
         "line2": "certinspect — scheduled checks, dedup & Slack/email.",
@@ -344,7 +352,7 @@ PROJECTS = [
     },
     {
         "slug": "cvewatcher",
-        "num": "04",
+        "num": "05",
         "name": "cvewatcher",
         "line1": "Self-hosted NIST NVD vulnerability tracker matching",
         "line2": "software inventory against CVEs, with web dashboard.",
@@ -352,7 +360,7 @@ PROJECTS = [
     },
     {
         "slug": "jpick",
-        "num": "05",
+        "num": "06",
         "name": "jpick",
         "line1": "Minimal, jq-like JSON query CLI written in C++20.",
         "line2": "Focused, fast, and built for everyday pipelines.",
@@ -360,7 +368,7 @@ PROJECTS = [
     },
     {
         "slug": "gaze",
-        "num": "06",
+        "num": "07",
         "name": "gaze",
         "line1": "Lightweight file-watcher CLI that re-runs commands",
         "line2": "whenever watched files change, like entr / watchexec.",
@@ -368,7 +376,7 @@ PROJECTS = [
     },
     {
         "slug": "hobble",
-        "num": "07",
+        "num": "08",
         "name": "hobble",
         "line1": "Fault-injection reverse proxy CLI: inject latency,",
         "line2": "HTTP errors, and dropped connections for testing.",
