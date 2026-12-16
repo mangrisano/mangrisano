@@ -1,25 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Michele Angrisano — Software Engineer at Namirial, PKI, Authentication and Digital Trust">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-    <stop offset="0" stop-color="#090e0b"/>
-    <stop offset="1" stop-color="#0d1510"/>
+    <stop offset="0" stop-color="#141921"/>
+    <stop offset="1" stop-color="#1a212c"/>
   </linearGradient>
   <linearGradient id="rule" x1="0" x2="1">
-    <stop offset="0" stop-color="#3ddc84"/>
-    <stop offset="1" stop-color="#1a7f49" stop-opacity="0.25"/>
+    <stop offset="0" stop-color="#88c0d0"/>
+    <stop offset="1" stop-color="#4c7a8a" stop-opacity="0.2"/>
   </linearGradient>
-  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-    <rect width="4" height="1" fill="#3ddc84" fill-opacity="0.025"/>
-  </pattern>
   <clipPath id="clip"><rect x="1" y="1" width="1198" height="278" rx="16"/></clipPath>
 </defs>
 <style>
   .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
   .sans{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,sans-serif}
-  .status{font-size:12px;fill:#6c967d;letter-spacing:1.2px}
-  .name{font-size:54px;font-weight:700;fill:#eef3ef;letter-spacing:-1.2px}
-  .sub{font-size:20px;fill:#9ab8a6;letter-spacing:-0.1px}
-  .role{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:18px;fill:#3ddc84;opacity:0;animation:role 10.5s infinite}
+  .status{font-size:12px;fill:#8595a8;letter-spacing:1.2px}
+  .name{font-size:54px;font-weight:700;fill:#eceff4;letter-spacing:-1.2px}
+  .sub{font-size:20px;fill:#a4b2c4;letter-spacing:-0.1px}
+  .role{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:18px;fill:#88c0d0;opacity:0;animation:role 10.5s infinite}
   .ch{opacity:0;animation:ch 10.5s infinite}
   .cur{opacity:0;animation:cur 10.5s infinite}
   @keyframes role{0%{opacity:0}1.5%,30%{opacity:1}33.3%,100%{opacity:0}}
@@ -29,10 +26,9 @@
 </style>
 <g clip-path="url(#clip)">
   <rect width="1200" height="280" fill="url(#bg)"/>
-  <rect width="1200" height="280" fill="url(#scan)"/>
   <rect x="0" y="0" width="1200" height="2.5" fill="url(#rule)"/>
 
-  <circle cx="78" cy="48" r="3.5" fill="#3ddc84"/>
+  <circle cx="78" cy="48" r="3.5" fill="#88c0d0"/>
   <text class="mono status" x="92" y="52">TTY0 · NAPOLI, IT · TLS 1.3 · VERIFIED</text>
 
   <text class="sans name" x="72" y="124">Michele Angrisano</text>
@@ -42,5 +38,5 @@
 
   <rect x="72" y="236" width="180" height="2" rx="1" fill="url(#rule)"/>
 </g>
-<rect x="1" y="1" width="1198" height="278" rx="16" fill="none" stroke="#1c3326" stroke-width="1.5"/>
+<rect x="1" y="1" width="1198" height="278" rx="16" fill="none" stroke="#2b3545" stroke-width="1.5"/>
 </svg>

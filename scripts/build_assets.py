@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate dark & light terminal-green SVG assets for Michele Angrisano's GitHub profile README."""
+"""Generate dark & light Nordic Frost SVG assets for Michele Angrisano's GitHub profile README."""
 
 from pathlib import Path
 from xml.sax.saxutils import escape
@@ -9,40 +9,36 @@ ASSETS = ROOT / "assets"
 
 THEMES = {
     "dark": {
-        "bg_start": "#090e0b",
-        "bg_end": "#0d1510",
-        "surface": "#0b120e",
-        "surface_alt": "#101a14",
-        "border": "#1c3326",
-        "text_primary": "#eef3ef",
-        "text_secondary": "#9ab8a6",
-        "text_muted": "#6c967d",
-        "accent": "#3ddc84",
-        "accent_dim": "#1a7f49",
-        "pill_bg": "#102017",
-        "pill_border": "#1f402d",
-        "pill_text": "#8bd4aa",
-        "pill_accent_text": "#3ddc84",
-        "scanline": "#3ddc84",
-        "scanline_opacity": "0.025",
+        "bg_start": "#141921",
+        "bg_end": "#1a212c",
+        "surface": "#171d26",
+        "surface_alt": "#1d2530",
+        "border": "#2b3545",
+        "text_primary": "#eceff4",
+        "text_secondary": "#a4b2c4",
+        "text_muted": "#8595a8",
+        "accent": "#88c0d0",
+        "accent_dim": "#4c7a8a",
+        "pill_bg": "#1b2833",
+        "pill_border": "#2f4759",
+        "pill_text": "#b2d4de",
+        "pill_accent_text": "#88c0d0",
     },
     "light": {
-        "bg_start": "#f8faf9",
-        "bg_end": "#f1f6f3",
-        "surface": "#fafcfb",
-        "surface_alt": "#f0f5f2",
-        "border": "#cfe0d5",
-        "text_primary": "#0e1f15",
-        "text_secondary": "#335440",
-        "text_muted": "#3f664f",
-        "accent": "#0a7533",
-        "accent_dim": "#085c27",
-        "pill_bg": "#ebf4ee",
-        "pill_border": "#c1dccb",
-        "pill_text": "#175c32",
-        "pill_accent_text": "#0a662c",
-        "scanline": "#0a7533",
-        "scanline_opacity": "0.018",
+        "bg_start": "#f9fbfc",
+        "bg_end": "#eef3f6",
+        "surface": "#fbfdfe",
+        "surface_alt": "#f0f5f8",
+        "border": "#d2dfe6",
+        "text_primary": "#1b242c",
+        "text_secondary": "#435763",
+        "text_muted": "#4d626e",
+        "accent": "#2b5d73",
+        "accent_dim": "#1f4557",
+        "pill_bg": "#ebf3f6",
+        "pill_border": "#c3d8e2",
+        "pill_text": "#2f5a6e",
+        "pill_accent_text": "#224e61",
     },
 }
 
@@ -83,11 +79,8 @@ def build_header(mode: str) -> str:
   </linearGradient>
   <linearGradient id="rule" x1="0" x2="1">
     <stop offset="0" stop-color="{t['accent']}"/>
-    <stop offset="1" stop-color="{t['accent_dim']}" stop-opacity="0.25"/>
+    <stop offset="1" stop-color="{t['accent_dim']}" stop-opacity="0.2"/>
   </linearGradient>
-  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-    <rect width="4" height="1" fill="{t['scanline']}" fill-opacity="{t['scanline_opacity']}"/>
-  </pattern>
   <clipPath id="clip"><rect x="1" y="1" width="1198" height="278" rx="16"/></clipPath>
 </defs>
 <style>
@@ -106,7 +99,6 @@ def build_header(mode: str) -> str:
 </style>
 <g clip-path="url(#clip)">
   <rect width="1200" height="280" fill="url(#bg)"/>
-  <rect width="1200" height="280" fill="url(#scan)"/>
   <rect x="0" y="0" width="1200" height="2.5" fill="url(#rule)"/>
 
   <circle cx="78" cy="48" r="3.5" fill="{t['accent']}"/>
@@ -152,11 +144,8 @@ def build_cert_card(mode: str) -> str:
 <defs>
   <linearGradient id="bar" x1="0" x2="1">
     <stop offset="0" stop-color="{t['accent']}"/>
-    <stop offset="1" stop-color="{t['accent_dim']}" stop-opacity="0.35"/>
+    <stop offset="1" stop-color="{t['accent_dim']}" stop-opacity="0.25"/>
   </linearGradient>
-  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-    <rect width="4" height="1" fill="{t['scanline']}" fill-opacity="{t['scanline_opacity']}"/>
-  </pattern>
   <clipPath id="clip"><rect x="1" y="1" width="818" height="280" rx="14"/></clipPath>
 </defs>
 <style>
@@ -166,7 +155,6 @@ def build_cert_card(mode: str) -> str:
 </style>
 <g clip-path="url(#clip)">
   <rect width="820" height="282" fill="{t['surface']}"/>
-  <rect width="820" height="282" fill="url(#scan)"/>
   <rect x="0" y="0" width="820" height="2.5" fill="url(#bar)"/>
   <rect x="0" y="2.5" width="820" height="42" fill="{t['surface_alt']}"/>
   <line x1="0" y1="44.5" x2="820" y2="44.5" stroke="{t['border']}" stroke-width="1"/>
@@ -236,9 +224,6 @@ def build_project_card(proj: dict, mode: str) -> str:
     <stop offset="0" stop-color="{t['accent']}"/>
     <stop offset="1" stop-color="{t['accent_dim']}" stop-opacity="0.15"/>
   </linearGradient>
-  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-    <rect width="4" height="1" fill="{t['scanline']}" fill-opacity="{t['scanline_opacity']}"/>
-  </pattern>
   <clipPath id="clip"><rect x="1" y="1" width="578" height="178" rx="14"/></clipPath>
 </defs>
 <style>
@@ -252,7 +237,6 @@ def build_project_card(proj: dict, mode: str) -> str:
 </style>
 <g clip-path="url(#clip)">
   <rect width="580" height="180" fill="{t['surface']}"/>
-  <rect width="580" height="180" fill="url(#scan)"/>
   <rect x="0" y="0" width="580" height="2" fill="url(#bar)"/>
 </g>
 <rect x="1" y="1" width="578" height="178" rx="14" fill="none" stroke="{t['border']}" stroke-width="1.5"/>
