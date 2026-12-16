@@ -30,13 +30,6 @@ Based in **Napoli, Italy** (Italian native · English professional), I design an
 
 ### Production Work
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/chain-dark.svg">
-    <img src="assets/chain-light.svg" alt="Engineering focus as a PKI trust chain: Root 01 Authentication and MFA (Namirial SafeAccess), Intermediate 02 Digital Signatures (Namirial Sign), Leaf 03 Security and TLS Tooling (Open Source)" width="100%">
-  </picture>
-</p>
-
 **[Namirial SafeAccess](https://www.namirial.com/en/security/passwordless-authentication/)** — enterprise passwordless, phishing-resistant MFA suite built on **FIDO2** and **PKI**, securing Windows workstations, web apps, and legacy environments.
 
 - Engineered core components of the **Python** backend and **native Node/C++** modules powering passwordless workstation login.
@@ -50,18 +43,21 @@ Based in **Napoli, Italy** (Italian native · English professional), I design an
 
 ### Open Source
 
-Focused, production-grade tooling built around certificate lifecycles, security visibility, and developer workflows.
+Focused, production-grade tooling around digital signatures, certificate lifecycles, and developer workflows.
 
 <p align="center">
   <a href="https://github.com/mangrisano/node-pades"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-node-pades-dark.svg"><img src="assets/card-node-pades-light.svg" alt="node-pades: Zero-dependency Node.js TypeScript library for PAdES (B-B to B-LTA) and PDF/A-safe digital signatures" width="49%"></picture></a>
   <a href="https://github.com/mangrisano/eidas-csc"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-eidas-csc-dark.svg"><img src="assets/card-eidas-csc-light.svg" alt="eidas-csc: Zero-dependency CSC API v2 client for Node.js with QTSP remote signing and optional node-pades adapter" width="49%"></picture></a>
   <a href="https://github.com/mangrisano/certinspect"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-certinspect-dark.svg"><img src="assets/card-certinspect-light.svg" alt="certinspect: X.509/TLS certificate inspector in Python" width="49%"></picture></a>
   <a href="https://github.com/mangrisano/certminder"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-certminder-dark.svg"><img src="assets/card-certminder-light.svg" alt="certminder: Continuous TLS certificate monitor and alerter in Python" width="49%"></picture></a>
-  <a href="https://github.com/mangrisano/cvewatcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cvewatcher-dark.svg"><img src="assets/card-cvewatcher-light.svg" alt="cvewatcher: Self-hosted NIST NVD vulnerability tracker in Python and FastAPI" width="49%"></picture></a>
-  <a href="https://github.com/mangrisano/jpick"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-jpick-dark.svg"><img src="assets/card-jpick-light.svg" alt="jpick: Minimal jq-like JSON query CLI in C++20" width="49%"></picture></a>
-  <a href="https://github.com/mangrisano/gaze"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gaze-dark.svg"><img src="assets/card-gaze-light.svg" alt="gaze: Lightweight file-watcher CLI in Go" width="49%"></picture></a>
-  <a href="https://github.com/mangrisano/hobble"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hobble-dark.svg"><img src="assets/card-hobble-light.svg" alt="hobble: Fault-injection reverse proxy CLI in Go" width="49%"></picture></a>
 </p>
+
+| More tools | Stack | Summary |
+| :--- | :--- | :--- |
+| **[cvewatcher](https://github.com/mangrisano/cvewatcher)** | Python · FastAPI | Self-hosted NIST NVD vulnerability tracker with background monitoring and web dashboard. |
+| **[jpick](https://github.com/mangrisano/jpick)** | C++20 | Minimal, `jq`-like JSON query CLI. |
+| **[gaze](https://github.com/mangrisano/gaze)** | Go | Lightweight file-watcher CLI that re-runs commands on change. |
+| **[hobble](https://github.com/mangrisano/hobble)** | Go | Fault-injection reverse proxy CLI for client resilience testing. |
 
 ### Technical Stack
 
@@ -72,23 +68,13 @@ Focused, production-grade tooling built around certificate lifecycles, security 
 | **Security & Trust** | PKI · X.509 · ASN.1 · TLS/SSL · mTLS / Client-Cert Auth · PKCS#12 · JOSE/JWT · FIDO2 · WebAuthn · eIDAS / PAdES / CSC API v2 / Remote Signing · CA |
 | **Infrastructure & Data** | Docker · Linux · PostgreSQL · Redis |
 
-<br>
+---
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <img src="assets/footer-light.svg" alt="Open to talking PKI, authentication, digital trust and backend systems" width="100%">
-</picture>
-
-<br>
-
-<sub>
+<p align="center">
+  Open to conversations about <strong>PKI, authentication, digital trust &amp; backend systems</strong>.<br>
   <a href="https://www.linkedin.com/in/michele-angrisano-2b812a1b8/">LinkedIn</a> ·
   <a href="mailto:michele.angrisano@gmail.com">michele.angrisano@gmail.com</a> ·
-  <a href="https://github.com/sponsors/mangrisano">Support via GitHub Sponsors</a>
-</sub>
-
-</div>
+  <a href="https://github.com/sponsors/mangrisano">GitHub Sponsors</a>
+</p>
 
 
