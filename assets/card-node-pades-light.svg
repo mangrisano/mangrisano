@@ -14,7 +14,7 @@
   <clipPath id="clip"><rect x="1" y="1" width="578" height="178" rx="14"/></clipPath>
 </defs>
 <style>
-  .sans{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+  .sans{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,sans-serif}
   .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
   .num{font-size:12px;fill:#4f8063;letter-spacing:1px}
   .name{font-size:24px;font-weight:700;fill:#0c2416;letter-spacing:-0.4px}

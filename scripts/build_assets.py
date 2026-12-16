@@ -118,7 +118,7 @@ def build_header(mode: str) -> str:
 </defs>
 <style>
   .mono{{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}}
-  .sans{{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}}
+  .sans{{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,sans-serif}}
   .status{{font-size:12px;fill:{t['text_muted']};letter-spacing:1.2px}}
   .name{{font-size:56px;font-weight:700;fill:{t['text_primary']};letter-spacing:-1.4px}}
   .sub{{font-size:20px;fill:{t['text_secondary']};letter-spacing:-0.1px}}
@@ -299,7 +299,7 @@ def build_trust_chain(mode: str) -> str:
   </linearGradient>
 </defs>
 <style>
-  .sans{{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}}
+  .sans{{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,sans-serif}}
   .mono{{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}}
   .step{{font-size:11px;fill:{t['text_muted']};letter-spacing:1.2px}}
   .title{{font-size:21px;font-weight:700;fill:{t['text_primary']};letter-spacing:-0.3px}}
@@ -415,7 +415,7 @@ def build_project_card(proj: dict, mode: str) -> str:
   <clipPath id="clip"><rect x="1" y="1" width="578" height="178" rx="14"/></clipPath>
 </defs>
 <style>
-  .sans{{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}}
+  .sans{{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,sans-serif}}
   .mono{{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}}
   .num{{font-size:12px;fill:{t['text_muted']};letter-spacing:1px}}
   .name{{font-size:24px;font-weight:700;fill:{t['text_primary']};letter-spacing:-0.4px}}

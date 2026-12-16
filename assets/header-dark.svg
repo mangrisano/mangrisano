@@ -33,7 +33,7 @@
 </defs>
 <style>
   .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
-  .sans{font-family:system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+  .sans{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,sans-serif}
   .status{font-size:12px;fill:#4d8562;letter-spacing:1.2px}
   .name{font-size:56px;font-weight:700;fill:#e4ffe9;letter-spacing:-1.4px}
   .sub{font-size:20px;fill:#7fbf96;letter-spacing:-0.1px}
