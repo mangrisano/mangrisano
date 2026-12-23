@@ -20,7 +20,7 @@
   <rect x="0" y="0" width="580" height="2" fill="url(#bar)"/>
 </g>
 <rect x="1" y="1" width="578" height="178" rx="14" fill="none" stroke="#d2dfe6" stroke-width="1.5"/>
-<text class="mono num" x="28" y="34">01</text>
+<text class="mono num" x="28" y="34">02</text>
 <text class="sans name" x="28" y="70">node-pades</text>
 <text class="sans desc" x="28" y="96">Zero-dependency PAdES (B-B to B-LTA) &amp; PDF/A-safe</text>
 <text class="sans desc" x="28" y="116">PDF signing library with async signers &amp; verification.</text>

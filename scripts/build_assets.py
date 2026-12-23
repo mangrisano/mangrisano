@@ -168,10 +168,19 @@ def build_cert_card(mode: str) -> str:
 '''
 
 
+FEATURED_PROJECT = {
+    "slug": "cvewatcher",
+    "num": "01",
+    "name": "cvewatcher",
+    "line1": "Self-hosted vulnerability monitoring — track software assets or import CycloneDX/SPDX SBOMs, match against NIST NVD & OSV.dev,",
+    "line2": "prioritize with CISA KEV & EPSS intelligence, triage findings, and run background alerting with a no-build web dashboard.",
+    "tags": ["PYTHON", "HINOKI", "NVD / OSV", "SBOM · KEV · EPSS", "SELF-HOSTED"],
+}
+
 PROJECTS = [
     {
         "slug": "node-pades",
-        "num": "01",
+        "num": "02",
         "name": "node-pades",
         "line1": "Zero-dependency PAdES (B-B to B-LTA) & PDF/A-safe",
         "line2": "PDF signing library with async signers & verification.",
@@ -179,7 +188,7 @@ PROJECTS = [
     },
     {
         "slug": "eidas-csc",
-        "num": "02",
+        "num": "03",
         "name": "eidas-csc",
         "line1": "Zero-dependency CSC API v2 client for Node.js with",
         "line2": "QTSP remote signing & optional node-pades adapter.",
@@ -187,7 +196,7 @@ PROJECTS = [
     },
     {
         "slug": "certinspect",
-        "num": "03",
+        "num": "04",
         "name": "certinspect",
         "line1": "X.509/TLS certificate inspector: expiry, trust chain,",
         "line2": "OCSP/CRL revocation, weak crypto & Prometheus output.",
@@ -195,13 +204,59 @@ PROJECTS = [
     },
     {
         "slug": "certminder",
-        "num": "04",
+        "num": "05",
         "name": "certminder",
         "line1": "Continuous TLS certificate monitor & alerter built on",
         "line2": "certinspect — scheduled checks, dedup & Slack/email.",
         "tags": ["PYTHON", "MONITORING"],
     },
 ]
+
+
+def build_featured_card(proj: dict, mode: str) -> str:
+    t = THEMES[mode]
+    pills = []
+    x = 28
+    for idx, tag in enumerate(proj["tags"]):
+        w = max(56, len(tag) * 8 + 22)
+        color = t["pill_accent_text"] if idx < 2 else t["pill_text"]
+        pills.append(
+            f'<rect x="{x}" y="136" width="{w}" height="24" rx="5" fill="{t["pill_bg"]}" stroke="{t["pill_border"]}" stroke-width="1"/>'
+            f'<text class="tag" x="{x + w / 2:.1f}" y="152" text-anchor="middle" fill="{color}">{escape(tag)}</text>'
+        )
+        x += w + 8
+
+    aria = f"{proj['name']}: {proj['line1']} {proj['line2']}"
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 186" width="1180" height="186" role="img" aria-label="{escape(aria)}">
+<defs>
+  <linearGradient id="bar" x1="0" x2="1">
+    <stop offset="0" stop-color="{t['accent']}"/>
+    <stop offset="1" stop-color="{t['accent_dim']}" stop-opacity="0.2"/>
+  </linearGradient>
+  <clipPath id="clip"><rect x="1" y="1" width="1178" height="184" rx="14"/></clipPath>
+</defs>
+<style>
+  .sans{{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,sans-serif}}
+  .mono{{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}}
+  .num{{font-size:12px;fill:{t['text_muted']};letter-spacing:1px}}
+  .name{{font-size:26px;font-weight:700;fill:{t['text_primary']};letter-spacing:-0.4px}}
+  .desc{{font-size:14.5px;fill:{t['text_secondary']}}}
+  .tag{{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:11px;font-weight:600;letter-spacing:0.6px}}
+  .arrow{{fill:none;stroke:{t['accent']};stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="1180" height="186" fill="{t['surface']}"/>
+  <rect x="0" y="0" width="1180" height="2.5" fill="url(#bar)"/>
+</g>
+<rect x="1" y="1" width="1178" height="184" rx="14" fill="none" stroke="{t['border']}" stroke-width="1.5"/>
+<text class="mono num" x="28" y="34"><tspan fill="{t['accent']}">FEATURED</tspan> · {proj['num']}</text>
+<text class="sans name" x="28" y="72">{escape(proj['name'])}</text>
+<text class="sans desc" x="28" y="98">{escape(proj['line1'])}</text>
+<text class="sans desc" x="28" y="118">{escape(proj['line2'])}</text>
+{''.join(pills)}
+<path class="arrow" d="M1138 34 L1152 20 M1141 20 H1152 V31"/>
+</svg>
+'''
 
 
 def build_project_card(proj: dict, mode: str) -> str:
@@ -255,6 +310,9 @@ def main() -> None:
     for mode in ("dark", "light"):
         (ASSETS / f"header-{mode}.svg").write_text(build_header(mode), encoding="utf-8")
         (ASSETS / f"cert-{mode}.svg").write_text(build_cert_card(mode), encoding="utf-8")
+        (ASSETS / f"card-{FEATURED_PROJECT['slug']}-{mode}.svg").write_text(
+            build_featured_card(FEATURED_PROJECT, mode), encoding="utf-8"
+        )
         for proj in PROJECTS:
             (ASSETS / f"card-{proj['slug']}-{mode}.svg").write_text(
                 build_project_card(proj, mode), encoding="utf-8"

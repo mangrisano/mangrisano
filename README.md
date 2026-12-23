@@ -43,7 +43,13 @@ Based in **Napoli, Italy** (Italian native · English professional), I design an
 
 ### Open Source
 
-Focused, production-grade tooling around digital signatures, certificate lifecycles, and developer workflows.
+Focused, production-grade tooling around vulnerability monitoring, digital signatures, certificate lifecycles, and developer workflows.
+
+<p align="center">
+  <a href="https://github.com/mangrisano/cvewatcher"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-cvewatcher-dark.svg"><img src="assets/card-cvewatcher-light.svg" alt="cvewatcher: Self-hosted vulnerability monitoring with SBOM import, NIST NVD and OSV.dev matching, CISA KEV and EPSS intelligence, built with hinoki by caspel26" width="98.5%"></picture></a>
+  <br>
+  <sub>Powered by <a href="https://github.com/caspel26/hinoki">hinoki</a> by <a href="https://github.com/caspel26">@caspel26</a> — Rust-backed Python API framework &amp; ORM</sub>
+</p>
 
 <p align="center">
   <a href="https://github.com/mangrisano/node-pades"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-node-pades-dark.svg"><img src="assets/card-node-pades-light.svg" alt="node-pades: Zero-dependency Node.js TypeScript library for PAdES (B-B to B-LTA) and PDF/A-safe digital signatures" width="49%"></picture></a>
@@ -54,7 +60,6 @@ Focused, production-grade tooling around digital signatures, certificate lifecyc
 
 | More tools | Stack | Summary |
 | :--- | :--- | :--- |
-| **[cvewatcher](https://github.com/mangrisano/cvewatcher)** | Python · FastAPI | Self-hosted NIST NVD vulnerability tracker with background monitoring and web dashboard. |
 | **[jpick](https://github.com/mangrisano/jpick)** | C++20 | Minimal, `jq`-like JSON query CLI. |
 | **[gaze](https://github.com/mangrisano/gaze)** | Go | Lightweight file-watcher CLI that re-runs commands on change. |
 | **[hobble](https://github.com/mangrisano/hobble)** | Go | Fault-injection reverse proxy CLI for client resilience testing. |
@@ -64,7 +69,7 @@ Focused, production-grade tooling around digital signatures, certificate lifecyc
 | Area | Technologies |
 | :--- | :--- |
 | **Languages** | Python · C++ · Go · TypeScript · Node.js |
-| **Backend & APIs** | FastAPI · Django · [django-ninja-aio-crud](https://github.com/caspel26/django-ninja-aio-crud) · REST · SOAP · Microservices |
+| **Backend & APIs** | [hinoki](https://github.com/caspel26/hinoki) · FastAPI · Django · [django-ninja-aio-crud](https://github.com/caspel26/django-ninja-aio-crud) · REST · SOAP · Microservices |
 | **Security & Trust** | PKI · X.509 · ASN.1 · TLS/SSL · mTLS / Client-Cert Auth · PKCS#12 · JOSE/JWT · FIDO2 · WebAuthn · eIDAS / PAdES / CSC API v2 / Remote Signing · CA |
 | **Infrastructure & Data** | Docker · Linux · PostgreSQL · Redis |
 

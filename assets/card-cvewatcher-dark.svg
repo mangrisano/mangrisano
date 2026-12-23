@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 186" width="1180" height="186" role="img" aria-label="cvewatcher: Self-hosted vulnerability monitoring — track software assets or import CycloneDX/SPDX SBOMs, match against NIST NVD &amp; OSV.dev, prioritize with CISA KEV &amp; EPSS intelligence, triage findings, and run background alerting with a no-build web dashboard.">
+<defs>
+  <linearGradient id="bar" x1="0" x2="1">
+    <stop offset="0" stop-color="#88c0d0"/>
+    <stop offset="1" stop-color="#4c7a8a" stop-opacity="0.2"/>
+  </linearGradient>
+  <clipPath id="clip"><rect x="1" y="1" width="1178" height="184" rx="14"/></clipPath>
+</defs>
+<style>
+  .sans{font-family:'Helvetica Neue',Helvetica,'Segoe UI',Arial,sans-serif}
+  .mono{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+  .num{font-size:12px;fill:#8595a8;letter-spacing:1px}
+  .name{font-size:26px;font-weight:700;fill:#eceff4;letter-spacing:-0.4px}
+  .desc{font-size:14.5px;fill:#a4b2c4}
+  .tag{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;font-size:11px;font-weight:600;letter-spacing:0.6px}
+  .arrow{fill:none;stroke:#88c0d0;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="1180" height="186" fill="#171d26"/>
+  <rect x="0" y="0" width="1180" height="2.5" fill="url(#bar)"/>
+</g>
+<rect x="1" y="1" width="1178" height="184" rx="14" fill="none" stroke="#2b3545" stroke-width="1.5"/>
+<text class="mono num" x="28" y="34"><tspan fill="#88c0d0">FEATURED</tspan> · 01</text>
+<text class="sans name" x="28" y="72">cvewatcher</text>
+<text class="sans desc" x="28" y="98">Self-hosted vulnerability monitoring — track software assets or import CycloneDX/SPDX SBOMs, match against NIST NVD &amp; OSV.dev,</text>
+<text class="sans desc" x="28" y="118">prioritize with CISA KEV &amp; EPSS intelligence, triage findings, and run background alerting with a no-build web dashboard.</text>
+<rect x="28" y="136" width="70" height="24" rx="5" fill="#1b2833" stroke="#2f4759" stroke-width="1"/><text class="tag" x="63.0" y="152" text-anchor="middle" fill="#88c0d0">PYTHON</text><rect x="106" y="136" width="70" height="24" rx="5" fill="#1b2833" stroke="#2f4759" stroke-width="1"/><text class="tag" x="141.0" y="152" text-anchor="middle" fill="#88c0d0">HINOKI</text><rect x="184" y="136" width="94" height="24" rx="5" fill="#1b2833" stroke="#2f4759" stroke-width="1"/><text class="tag" x="231.0" y="152" text-anchor="middle" fill="#b2d4de">NVD / OSV</text><rect x="286" y="136" width="158" height="24" rx="5" fill="#1b2833" stroke="#2f4759" stroke-width="1"/><text class="tag" x="365.0" y="152" text-anchor="middle" fill="#b2d4de">SBOM · KEV · EPSS</text><rect x="452" y="136" width="110" height="24" rx="5" fill="#1b2833" stroke="#2f4759" stroke-width="1"/><text class="tag" x="507.0" y="152" text-anchor="middle" fill="#b2d4de">SELF-HOSTED</text>
+<path class="arrow" d="M1138 34 L1152 20 M1141 20 H1152 V31"/>
+</svg>

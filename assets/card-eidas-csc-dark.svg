@@ -20,7 +20,7 @@
   <rect x="0" y="0" width="580" height="2" fill="url(#bar)"/>
 </g>
 <rect x="1" y="1" width="578" height="178" rx="14" fill="none" stroke="#2b3545" stroke-width="1.5"/>
-<text class="mono num" x="28" y="34">02</text>
+<text class="mono num" x="28" y="34">03</text>
 <text class="sans name" x="28" y="70">eidas-csc</text>
 <text class="sans desc" x="28" y="96">Zero-dependency CSC API v2 client for Node.js with</text>
 <text class="sans desc" x="28" y="116">QTSP remote signing &amp; optional node-pades adapter.</text>
